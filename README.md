@@ -21,7 +21,7 @@ PowerShell SDK for the NORFIX licensing API (`/api/client/*`). Zero modules —
 ```powershell
 . ./Norfix.ps1   # dot-source — makes the NorfixClient class visible
 
-$client = [NorfixClient]::new('https://your-domain', 'MyApp', 'OWNER_ID', 'SECRET', '1.0')
+$client = [NorfixClient]::new('https://ahanov.net', 'MyApp', 'OWNER_ID', 'SECRET', '1.0')
 $client.Handshake()
 $client.LicenseLogin('NRFX-XXXX-XXXX-XXXX')
 $client.SessionCheck()

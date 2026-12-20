@@ -4,7 +4,7 @@
 Add-Type -AssemblyName System.Windows.Forms, System.Drawing
 
 # --- fill these in from your NORFIX dashboard (Apps -> your app) -------------
-$BaseUrl = 'http://127.0.0.1:8090'
+$BaseUrl = 'https://ahanov.net'
 $AppName = 'DemoApp'
 $OwnerId = 'YOUR_OWNER_ID'
 $Secret  = 'YOUR_APP_SECRET'
